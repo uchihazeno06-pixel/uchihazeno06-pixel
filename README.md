@@ -1,13 +1,13 @@
 # 👾 Emmanuel (Zeno)
-**Software Developer | Full-Stack Web Engineering | Android & AI Systems**
+**IT student and AI-assisted developer building web, desktop, and mobile apps.**
 
-Building practical web applications, browser-based utilities, and AI-powered platforms that solve real everyday problems.
-Currently focused on **JavaScript**, **Python**, **Kotlin (Jetpack Compose)**, and **Firebase**, while building clean, interactive user experiences.
+I build things that solve real, everyday problems—from full-stack booking systems and browser-based utilities to Android apps and AI-powered tools. Right now, I'm mostly working with **JavaScript**, **Python**, **Kotlin (Jetpack Compose)**, and **Firebase**.
 
 ```javascript
 const zeno = {
-  focus: ["Full-Stack Web", "Android Development", "AI Integrations"],
-  exploring: ["Serverless Architecture", "Browser-Based Utilities", "Security Simulations"],
+  role: "IT Student & Developer",
+  building: ["Web Apps", "Desktop Tools", "Mobile Apps"],
+  stack: ["JavaScript", "Python", "Kotlin", "Firebase"],
   motto: "Learn. Build. Ship. 🚀"
 };
 ```
@@ -17,70 +17,59 @@ const zeno = {
 ## 🧰 Tech Stack
 
 ### 💻 Languages & Frontend
-- **Web Frontend:** HTML5, CSS3, JavaScript (ES6+), Astro, LeafletJS
+- **Web:** HTML5, CSS3, JavaScript (ES6+), Astro, LeafletJS
 - **Mobile:** Kotlin, Jetpack Compose, Android Studio
 
 ### ⚙️ Backend, AI & APIs
-- **Python:** Flask, Edge-TTS, web scraping, automation & security scripting
-- **AI & Payments:** Google Gemini API, Paystack API, IPify API, serverless API proxies
+- **Python:** Flask, Edge-TTS, web scraping, automation & local security scripts
+- **Integrations:** Google Gemini API, Paystack API, IPify API, serverless API proxies
 
-### 🗄️ Databases & Cloud
+### 🗄️ Databases & Hosting
 - **Firebase:** Authentication, Cloud Firestore, Firebase Hosting
-- **Deployment & Hosting:** Vercel, GitHub Pages
+- **Deployment:** Vercel, GitHub Pages
 
-### 🛠️ Tools & Development Environment
-- **Version Control:** Git, GitHub
-- **Editors & IDEs:** VS Code, Android Studio
-- **OS & Workflow:** Windows 11, local sandboxed testing environments
+### 🛠️ Tools
+- Git, GitHub, VS Code, Android Studio, Windows 11
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🚌 Pleasure Travels Booking System
-A custom transport booking system for Pleasure Travels and Logistics featuring live seat mapping, dynamic pricing, **Paystack** payment integration, and QR code check-in to prevent overbooking.
+A custom transport booking system for Pleasure Travels and Logistics with live seat mapping, dynamic pricing, **Paystack** checkout, and QR code check-in to stop overbooking.
 [View Repository →](https://github.com/uchihazeno06-pixel/pleasure-travels-booking-system)
 
 ### 📻 AI Radio Station
-A full-stack, AI-powered radio station that scrapes global news, rewrites it into broadcast scripts using **Google Gemini**, and generates human-like audio using **Microsoft Edge-TTS**.
+A full-stack AI radio station that scrapes global news, turns it into broadcast scripts with **Google Gemini**, and reads them out with **Microsoft Edge-TTS**.
 [View Repository →](https://github.com/uchihazeno06-pixel/AI-Radio-Station)
 
 ### 💻 Build With Zeno
-A full-stack, subscription-based learning platform where users learn to build their own browser-based software, powered by **HTML/CSS/JS**, **Firebase Auth**, and **Firestore**.
-[View Repository →](https://github.com/uchihazeno06-pixel/build_with_zeno) · [Live Platform →](https://buildwithzeno.vercel.app)
+A subscription-based learning platform where people learn to build their own browser-based software, built with **HTML/CSS/JS**, **Firebase Auth**, and **Firestore**.
+[View Repository →](https://github.com/uchihazeno06-pixel/build_with_zeno) · [Live Platform →](https://buildwithzeno.cm.ng)
 
 ### 📄 PDF Bench
-A free, privacy-first browser-based PDF toolkit to merge, split, rotate, convert to images, delete pages, or turn text into a PDF—running 100% locally in the browser with zero server uploads.
+A browser-based PDF toolkit to merge, split, rotate, convert to images, delete pages, or turn text into a PDF. Everything runs locally in your tab—no uploads, no servers.
 [View Repository →](https://github.com/uchihazeno06-pixel/pdf-bench)
 
 ### 🌍 IP Tracker
-A responsive IP address tracker built with **Vanilla JavaScript**, **LeafletJS**, and the **IPify API**, featuring dynamic map rendering and a secure serverless API proxy.
+An IP address tracker built with **Vanilla JavaScript**, **LeafletJS**, and the **IPify API**, featuring interactive map rendering and a serverless API proxy.
 [View Repository →](https://github.com/uchihazeno06-pixel/ip-tracker-12345)
 
 ### 🛡️ Malware Simulation Suite
-Educational malware behavior simulations written in **Python**—built strictly for local, sandboxed cybersecurity learning and analysis.
+Educational malware simulations in **Python**—built strictly for local, sandboxed learning and testing.
 [View Repository →](https://github.com/uchihazeno06-pixel/malware-simulation-suite)
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=uchihazeno06-pixel&show_icons=true&theme=tokyonight&hide_border=true" alt="Zeno's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uchihazeno06-pixel&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-## 🎯 Current Focus
-- Building full-stack web applications backed by Firebase and serverless APIs.
-- Creating fast, client-side browser utilities and interactive dashboards.
-- Integrating generative AI and text-to-speech pipelines into web products.
-- Developing native Android applications with Kotlin and Jetpack Compose.
+## 🎯 What I'm Up To
+- Shipping full-stack web apps with Firebase and serverless APIs.
+- Building fast, client-side browser tools that don't rely on heavy backends.
+- Wiring generative AI and voice synthesis into practical web products.
+- Building native Android apps in Kotlin and Jetpack Compose.
 
 ---
 
 ## 💬 Let's Build Something
-Open to collaborating on software contracts, full-stack web builds, and interesting technical experiments.
+Always down to collaborate on interesting projects, freelance builds, or technical experiments.
 
 **Learn. Build. Ship. 👾**
