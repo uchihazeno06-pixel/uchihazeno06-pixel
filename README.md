@@ -47,7 +47,7 @@ A full-stack, AI-powered radio station that scrapes global news, rewrites it int
 
 ### 💻 Build With Zeno
 A full-stack, subscription-based learning platform where users learn to build their own browser-based software, powered by **HTML/CSS/JS**, **Firebase Auth**, and **Firestore**.
-[View Repository →](https://github.com/uchihazeno06-pixel/build_with_zeno) · [Live Platform →](https://buildwithzeno.com.ng)
+[View Repository →](https://github.com/uchihazeno06-pixel/build_with_zeno) · [Live Platform →](https://buildwithzeno.vercel.app)
 
 ### 📄 PDF Bench
 A free, privacy-first browser-based PDF toolkit to merge, split, rotate, convert to images, delete pages, or turn text into a PDF—running 100% locally in the browser with zero server uploads.
